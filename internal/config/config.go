@@ -1,7 +1,10 @@
 package config
 
 import (
+	"errors"
+	"fmt"
 	"os"
+	"strconv"
 
 	"github.com/joho/godotenv"
 )
@@ -25,8 +28,15 @@ type ServerConfig struct {
 
 // Load reads settings from .env file or system
 func Load() (*Config, error) {
-	// Try to read .env file (only in development)
-	godotenv.Load()
+	if err := godotenv.Load(); err != nil && !errors.Is(err, os.ErrNotExist) {
+		return nil, fmt.Errorf("load environment file: %w", err)
+	}
+
+	port := getEnv("PORT", "3000")
+	portNumber, err := strconv.Atoi(port)
+	if err != nil || portNumber < 1 || portNumber > 65535 {
+		return nil, fmt.Errorf("PORT must be a number between 1 and 65535")
+	}
 
 	return &Config{
 		App: AppConfig{
@@ -34,7 +44,7 @@ func Load() (*Config, error) {
 			Env:  getEnv("APP_ENV", "development"),
 		},
 		Server: ServerConfig{
-			Port: getEnv("PORT", "3000"),
+			Port: port,
 		},
 	}, nil
 }

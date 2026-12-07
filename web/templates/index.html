@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0f">
+    <meta name="description" content="Meet independent builders, designers, mobile makers, and storytellers on GigFlow. Find a new point of view for your next big idea.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GigFlow — The future needs a crew">
+    <meta property="og:description" content="Independent makers for ideas that refuse to stay small. Find your next collaborator on GigFlow.">
+    <title>GigFlow — The future needs a crew</title>
+    <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="#top" aria-label="GigFlow home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h8.5a4.5 4.5 0 1 1 0 9H8m0 0 3-3m-3 3 3 3M19 7h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                GigFlow
+            </a>
+            <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+                <a href="#services">Explore services</a>
+                <a href="#why-gigflow">Why GigFlow</a>
+                <a href="#how-it-works">How it works</a>
+                <a href="#people">Our talent</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="nav-login" href="#services">Browse talent</a>
+                <a class="button button-small" href="#services"><span class="button-label-full">Find a freelancer</span><span class="button-label-compact">Find talent</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Lagos roots <span class="eyebrow-slash">/</span> Independent minds</p>
+                    <h1 id="hero-title">THE FUTURE<br><em>NEEDS A CREW.</em></h1>
+                    <p class="hero-copy">Big ideas need more than a brief. Meet the independent builders, designers, mobile makers, and storytellers ready to help make your next move real.</p>
+                    <div class="hero-buttons">
+                        <a class="button" href="#services">Explore services <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                        <a class="button button-light" href="#how-it-works">How GigFlow works</a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="avatar-stack" aria-hidden="true"><span>SJ</span><span>TG</span><span>OG</span></span>
+                        <span>Four disciplines. Independent makers. One creative current.</span>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="orbit" aria-hidden="true"><span class="orbit-dot"></span><span class="orbit-cross"></span></div>
+                    {{with index .Gigs 0}}
+                    <article class="service-preview">
+                        <div class="preview-top">
+                            <span class="preview-label">GigFlow roster <span aria-hidden="true">/</span> 001</span>
+                            <span class="preview-status">Featured offer</span>
+                        </div>
+                        <div class="preview-art" aria-hidden="true">
+                            <span class="preview-art-index" aria-hidden="true">GF<span>_</span></span>
+                            <svg viewBox="0 0 160 130" fill="none"><path d="M25 25h110v80H25z" stroke="#C9FF56" stroke-width="2"/><path d="M25 41h110" stroke="#C9FF56" stroke-width="2"/><circle cx="35" cy="33" r="2" fill="#FF7959"/><circle cx="43" cy="33" r="2" fill="#C9FF56"/><circle cx="51" cy="33" r="2" fill="#AA8BFF"/><path d="m59 61-10 9 10 9m42-18 10 9-10 9m-17-23-8 29m-8 14h42" stroke="#F0F0F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 113h64" stroke="#C9FF56" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                        <h2 class="preview-title">Build beyond the brief.</h2>
+                        <p class="preview-subtitle">{{.Title}}</p>
+                        <div class="preview-bottom">
+                            <div class="preview-person"><span class="person-avatar" aria-hidden="true">{{printf "%.1s" .Freelancer}}</span><span>{{.Freelancer}}</span></div>
+                            <span class="preview-price">{{.Currency}} {{printf "%.0f" .Price}}</span>
+                        </div>
+                    </article>
+                    {{end}}
+                    <div class="floating-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 14.6 9l5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.9L12 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Clear offers.<br>Thoughtful matches.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-strip" aria-label="GigFlow marketplace at a glance">
+            <div class="container trust-inner">
+                <span class="trust-label">Independent talent<br>on a different frequency</span>
+                <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>{{len .Gigs}} listed offers</span>
+                <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.7 2.9 8.3 7 10 4.1-1.7 7-5.3 7-10V6l-7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Independent specialists</span>
+                <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18m5-13c0-1.7-1.8-3-5-3S7 6.3 7 8s1.8 3 5 3 5 1.3 5 3-1.8 4-5 4-5-1.3-5-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Upfront starting prices</span>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="services-top">
+                    <div class="section-heading">
+                        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Tune into your next collaborator</p>
+                        <h2 id="services-title">Different disciplines.<br>One shared ambition.</h2>
+                        <p>From the first line of code to the last word of a launch, find the independent skills that can move your idea forward.</p>
+                    </div>
+                    <a class="button button-light button-small" href="#people">Meet the talent <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+                <div class="service-grid">
+                    {{range .Gigs}}
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            {{if eq .Category "Backend"}}
+                            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="6" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="14" width="18" height="6" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M7 7h.01M7 17h.01M11 7h6m-6 10h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                            {{else if eq .Category "Design"}}
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.5-3.3l-.5-.6a1.5 1.5 0 0 1 1.1-2.5H17a4 4 0 0 0 4-4c0-4.2-4-7.6-9-7.6Z" stroke="currentColor" stroke-width="1.7"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/><circle cx="10" cy="7.5" r="1" fill="currentColor"/><circle cx="15" cy="8" r="1" fill="currentColor"/></svg>
+                            {{else if eq .Category "Mobile"}}
+                            <svg viewBox="0 0 24 24" fill="none"><rect x="6" y="2.5" width="12" height="19" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M10 5h4m-3 13.5h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                            {{else}}
+                            <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h14v16H5zM8 8h8M8 12h8m-8 4h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            {{end}}
+                        </div>
+                        <p class="service-category">{{.Category}}</p>
+                        <h3>{{.Title}}</h3>
+                        <p class="service-description">{{.Description}}</p>
+                        <div class="service-meta">
+                            <span>Starting at<strong>{{.Currency}} {{printf "%.0f" .Price}}</strong></span>
+                            <a href="#how-it-works" aria-label="See the project steps for {{.Title}}">See project steps <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    {{end}}
+                </div>
+                <p class="listing-note">Prices shown are starting points in the currency listed. Confirm the final scope and quote with the freelancer before work begins.</p>
+            </div>
+        </section>
+
+        <section class="section value-section" id="why-gigflow" aria-labelledby="why-title">
+            <div class="container value-grid">
+                <div class="value-panel" aria-label="GigFlow's approach to finding independent talent">
+                    <span class="panel-tag">Find your frequency</span>
+                    <p class="panel-quote">“The right people change what a good idea can become.”</p>
+                    <div class="panel-footer"><span class="person-avatar" aria-hidden="true">GF</span><span>The GigFlow approach</span></div>
+                </div>
+                <div class="value-copy">
+                    <div class="section-heading">
+                        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Why GigFlow</p>
+                        <h2 id="why-title">A little less scrolling.<br>A lot more spark.</h2>
+                        <p>Skip the sea of same-sounding profiles. Start with a defined skill, a real name, and a visible starting point—and spend your energy shaping the work.</p>
+                    </div>
+                    <div class="value-list">
+                        <div class="value-item"><span class="value-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Know what you’re exploring</h3><p>Each offer describes a defined area of expertise, so it’s easier to see whether it lines up with your project.</p></div></div>
+                        <div class="value-item"><span class="value-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>See the person behind the work</h3><p>Listings name the independent freelancer offering the service—not an anonymous roster.</p></div></div>
+                        <div class="value-item"><span class="value-check" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Start with a real number</h3><p>Starting prices help you plan. Confirm deliverables, timing, and the final quote directly before committing.</p></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section process-section" id="how-it-works" aria-labelledby="process-title">
+            <div class="container">
+                <div class="section-heading center">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A clear path from idea to action</p>
+                    <h2 id="process-title">Three steps to get started.</h2>
+                    <p>Turn “I need a hand” into a useful first conversation. Take the time to align on scope before you begin.</p>
+                </div>
+                <div class="steps">
+                    <article class="step"><span class="step-number">01</span><h3>Explore the services</h3><p>Browse the listed disciplines and choose the offer closest to what you need.</p><a class="step-link" href="#services">See the services <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+                    <article class="step"><span class="step-number">02</span><h3>Get specific about your goal</h3><p>Write down the outcome, any must-haves, and the context the freelancer needs to understand your project.</p></article>
+                    <article class="step"><span class="step-number">03</span><h3>Agree on the details</h3><p>Discuss availability, deliverables, timing, and final pricing with the freelancer before work starts.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section people-section" id="people" aria-labelledby="people-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> The makers behind the signal</p>
+                    <h2 id="people-title">Meet the crew.</h2>
+                    <p>Good work has a human on the other end. Get to know the independent freelancers currently featured on GigFlow.</p>
+                </div>
+                <div class="people-grid">
+                    {{range .Gigs}}
+                    <article class="person-card">
+                        <div class="person-art" aria-hidden="true"><span class="person-monogram">{{printf "%.1s" .Freelancer}}</span><span class="person-art-index">GF / {{.Category}}</span></div>
+                        <div class="person-info"><p class="person-role">{{.Category}}</p><h3>{{.Freelancer}}</h3><p>{{.Title}}</p></div>
+                    </article>
+                    {{end}}
+                </div>
+                <p class="people-note">These are the independent freelancers behind the current service listings. Availability may vary.</p>
+            </div>
+        </section>
+
+        <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+            <div class="container faq-layout">
+                <div class="section-heading">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Before you tune in</p>
+                    <h2 id="faq-title">Good questions.<br>Straight answers.</h2>
+                    <p>Know what to expect before you reach out and start planning the work.</p>
+                </div>
+                <div class="faq-list">
+                    <details><summary>What is GigFlow?</summary><p>GigFlow is a place to explore independent services across backend development, brand design, mobile apps, and content. The listings introduce the service and the freelancer offering it.</p></details>
+                    <details><summary>How do the listed prices work?</summary><p>Prices are starting points for the services shown and are displayed in the listed currency. The final quote depends on the specific deliverables and scope you agree with the freelancer.</p></details>
+                    <details><summary>How do I choose the right service?</summary><p>Start with the outcome you need, then compare it with each service description. If the fit isn’t clear, prepare a short project brief that explains your goals and ask the freelancer to confirm whether it matches their offer.</p></details>
+                    <details><summary>Does a listing guarantee availability or delivery time?</summary><p>No. Availability, schedule, and delivery dates need to be confirmed directly with the freelancer before you commit.</p></details>
+                    <details><summary>Can I request work beyond what’s described?</summary><p>You can discuss custom requirements with the freelancer. Agree on any added deliverables, timing, and revised price in writing before the work begins.</p></details>
+                    <details id="faq-project-details"><summary>How do payments and project protection work?</summary><p>Payment and project terms are not specified on this page. Confirm the payment method, milestones, cancellation terms, and any protections with the freelancer before you start.</p></details>
+                    <details id="faq-contact"><summary>How can I contact a freelancer?</summary><p>This page does not publish direct contact details or a contact form. Confirm the contact channel through an official GigFlow or freelancer source before sharing project information.</p></details>
+                    <details id="faq-privacy"><summary>What should I share in a project brief?</summary><p>Share the details needed to explain your goals and scope. Don’t include passwords, payment credentials, or confidential information in an initial enquiry. Confirm how project information will be handled before sending sensitive materials.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-card">
+                    <div class="cta-copy"><p>Transmit your next big idea</p><h2 id="cta-title">The future needs a crew. Find yours.</h2></div>
+                    <a class="button" href="#services">Find your crew <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="#top" aria-label="GigFlow home">
+                        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 7h8.5a4.5 4.5 0 1 1 0 9H8m0 0 3-3m-3 3 3 3M19 7h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        GigFlow
+                    </a>
+                    <p class="footer-about">A creative current for ambitious work. Independent minds in code, design, mobile, and words—connected from Lagos to wherever your idea needs to go.</p>
+                </div>
+                <nav class="footer-column" aria-label="Explore">
+                    <h2>Explore</h2>
+                    <ul><li><a href="#services">Services</a></li><li><a href="#people">Our talent</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#faq">Frequently asked questions</a></li></ul>
+                </nav>
+                <nav class="footer-column" aria-label="About GigFlow">
+                    <h2>About</h2>
+                    <ul><li><a href="#why-gigflow">Why GigFlow</a></li><li><a href="#people">Independent freelancers</a></li><li><a href="#services">Browse opportunities</a></li></ul>
+                </nav>
+                <div class="footer-column footer-action">
+                    <h2>Ready to get started?</h2>
+                    <p class="footer-action-copy">Have a project in mind? Start by choosing the offer that best fits your goals and scope.</p>
+                    <a class="footer-contact-link" href="#services">Browse services <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; GigFlow. Independent talent, real names.</p>
+                <div class="footer-legal"><a href="#faq-project-details">Project &amp; payment details</a><a href="#faq-privacy">Information &amp; safety</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/site.js" defer></script>
+</body>
+</html>
