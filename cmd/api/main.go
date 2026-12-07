@@ -35,7 +35,7 @@ func main() {
 		return c.JSON(fiber.Map{"status": "ok"})
 	})
 
-	log.Printf("%s listening on http://localhost:%s", cfg.App.Name, cfg.Server.Port)
+	log.Printf("%s listening on port %s", cfg.App.Name, cfg.Server.Port)
 
 	if err := app.Listen(":" + cfg.Server.Port); err != nil {
 		log.Fatal(err)

@@ -1,0 +1,8 @@
+.git
+.env
+jakes.env
+bin
+coverage.out
+coverage.html
+*.exe
+*.test

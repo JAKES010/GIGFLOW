@@ -43,6 +43,38 @@ The server reads `.env` when present. Existing process environment variables
 take precedence over values loaded from that file. If `.env` is absent, the
 application uses the defaults below.
 
+## Deploy to Fly.io
+
+The repository includes a multi-stage `Dockerfile` and a `fly.toml`. The
+container runs the app as a non-root user, includes the templates and static
+assets, and runs `go test ./...` before building the production binary. Fly.io
+routes HTTPS traffic to the app on port `8080` and checks `/health`.
+
+1. Install `flyctl` from the [Fly.io installation guide](https://fly.io/docs/flyctl/install/),
+   then authenticate with `fly auth login`.
+2. Check that the app name in `fly.toml` is available. If it is not, replace
+   `gigflow-jakes010` with a globally unique Fly app name.
+3. From the repository root, create the Fly app and deploy:
+
+   ```powershell
+   fly launch --no-deploy
+   fly deploy
+   ```
+
+4. Verify the deployment:
+
+   ```powershell
+   fly status
+   fly checks list
+   fly logs
+   ```
+
+Fly sets `PORT` to `8080` through the app configuration. Do not copy
+`jakes.env` into the production image; production settings belong in Fly
+configuration or Fly secrets. No application secrets are currently required.
+The catalog is in memory, so listing changes made at runtime do not persist
+across machine restarts.
+
 ## Configuration
 
 | Variable | Default | Purpose |
@@ -72,6 +104,9 @@ gofmt -w .\cmd\api\main.go .\internal\config\config.go .\internal\config\config_
 ## Project layout
 
 ```text
+.dockerignore                   Excludes local and secret files from image builds
+Dockerfile                      Multi-stage, non-root production image build
+fly.toml                        Fly.io service, port, HTTPS, and health-check config
 cmd/
   api/
     main.go                    Application setup and HTTP routes
